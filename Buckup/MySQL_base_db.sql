@@ -69,6 +69,6 @@ FROM products
 WHERE stock <= 10;
 
 /*5.各商品の累計売上を計算して取得する。*/
-SELECT products.name, products.price * orders.quantity AS TotalSalesPrice
+SELECT products.name, products.price * orders.quantity AS total_sales_price
 FROM products
 INNER JOIN orders ON products.id = orders.product_id;
