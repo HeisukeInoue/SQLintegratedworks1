@@ -33,9 +33,9 @@ INSERT INTO products (name, price, stock) VALUES
 CREATE TABLE orders (
     id INT AUTO_INCREMENT PRIMARY KEY,
     user_id INT, 
-    FOREIGN KEY (id) REFERENCES users(id),
+    FOREIGN KEY (user_id) REFERENCES users(id),
     product_id INT, 
-    FOREIGN KEY (id) REFERENCES products(id),
+    FOREIGN KEY (product_id) REFERENCES products(id),
     quantity INT,
     order_date DATETIME DEFAULT CURRENT_TIMESTAMP,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
